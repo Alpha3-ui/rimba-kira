@@ -29,6 +29,7 @@ function nav(title,small,back='back'){
 window.addEventListener('scroll',()=>{root.classList.toggle('shifted',window.scrollY>6)},{passive:true});
 function page(id,html){
  screen=id;fadeTrack();root.className=id;root.innerHTML=html;window.scrollTo(0,0);modal.innerHTML='';$('#party').innerHTML='';
+ renderRelease(id);
 }
 function home(){
  clearTime();paused=false;match=null;selection=[];closePop();
